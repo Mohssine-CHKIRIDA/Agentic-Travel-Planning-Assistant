@@ -1,0 +1,39 @@
+# Environment and secrets
+.env
+.env.*
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Dependencies and packages
+site-packages/
+*.whl
+*.egg
+*.egg-info/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Memory
+memory.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build artifacts
+build/
+dist/
